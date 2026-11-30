@@ -168,6 +168,11 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 .st { display:inline-block; font:600 12px/1.4 var(--body); padding:2px 9px; border-radius:999px; white-space:nowrap; }
 .st.done { background:#d9f2e3; color:#145a32; } .st.wip { background:#fff1c9; color:#6b4b00; } .st.todo { background:#e6e9f2; color:#3b4566; }
 .status-key { margin-top:14px; } .status-key .st { font-size:12px; }
+.dl { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:10px 0 4px; }
+.dl .lbl { margin:0 4px 0 0; color:var(--muted); }
+.dl a { display:inline-flex; align-items:center; gap:6px; font:600 13px/1.2 var(--body); text-decoration:none; background:var(--tag); color:var(--ink); padding:6px 11px; border-radius:999px; border:1px solid var(--line); }
+.dl a::before { content:"↓"; font-weight:700; }
+.dl a:hover { border-color:var(--navy); }
 </style>
 </head>
 <body>
@@ -176,24 +181,24 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <header class="band"><div class="wrap">
   <div class="eyebrow">CM 730 · Bud Light 2027 campaign · team brief · updated Nov 29</div>
   <h1>Your can. <span class="frame">Your crew.</span></h1>
-  <p class="lede">This brief now follows <b>the assignment PDF, part by part</b>: Part 1 Agency → Part 2 SWOT and target segments → Part 3 the seven plan items. Each part says <b>who owns it</b>, <b>what is already decided</b>, the <b>real cases and numbers</b> behind it, and <b>what is still to do</b>. Boxes marked <b>Draft ideas</b> are only suggestions; the owner of that part decides.</p>
-  <div class="tags status-key"><span class="st done">Decided</span><span class="st wip">In progress</span><span class="st todo">Owner to write</span></div>
+  <p class="lede">This brief follows <b>the assignment PDF, part by part</b>: Part 1 Agency → Part 2 SWOT and target segments → Part 3 the seven plan items. Each part says <b>who owns it</b>, what we have so far, the <b>real cases and numbers</b> behind it, and what is still to do. This page is the short version; the <b>full files</b> are under each part to download. Boxes marked <b>Draft ideas</b> are only suggestions; the owner of that part decides.</p>
 </div></header>
 
 <main class="wrap">
 
 <h2 data-sec="overview" data-nav="Overview"><span class="n">·</span>Where we are</h2>
+<div class="dl"><span class="lbl">Full files</span><a href="files/Assignment-Final-Team.pdf" download>Assignment PDF</a><a href="files/Campaign-Outline-ZH.md" download>Campaign outline (Chinese)</a><a href="files/Evidence-Library-ZH.md" download>Discussion &amp; evidence library (Chinese)</a></div>
 <div class="tbl"><table>
-  <tr><th>Part (points)</th><th>Owner</th><th>Status</th></tr>
-  <tr><td>Part 1 · Agency (10)</td><td>Miaomiao</td><td><span class="st done">Decided</span></td></tr>
-  <tr><td>Part 2 · SWOT + 3 segments (20)</td><td>Miaomiao</td><td><span class="st done">Decided</span></td></tr>
-  <tr><td>Part 3 ① Big Idea</td><td>Miaomiao</td><td><span class="st done">Decided</span></td></tr>
-  <tr><td>Part 3 ② Advertising / Promotions</td><td>Miaomiao</td><td><span class="st wip">In progress</span></td></tr>
-  <tr><td>Part 3 ③ Public Relations</td><td>Teammate</td><td><span class="st todo">Owner to write</span></td></tr>
-  <tr><td>Part 3 ④ Employee Engagement</td><td>Teammate</td><td><span class="st todo">Owner to write</span></td></tr>
-  <tr><td>Part 3 ⑤ Social Media</td><td>Teammate</td><td><span class="st todo">Owner to write</span></td></tr>
-  <tr><td>Part 3 ⑥ Timeline (+ risks)</td><td>Teammate</td><td><span class="st todo">Owner to write</span></td></tr>
-  <tr><td>Part 3 ⑦ KPIs + closing</td><td>Teammate</td><td><span class="st todo">Owner to write</span></td></tr>
+  <tr><th>Part (points)</th><th>Owner</th></tr>
+  <tr><td>Part 1 · Agency (10)</td><td>Miaomiao</td></tr>
+  <tr><td>Part 2 · SWOT + 3 segments (20)</td><td>Miaomiao</td></tr>
+  <tr><td>Part 3 ① Big Idea</td><td>Miaomiao</td></tr>
+  <tr><td>Part 3 ② Advertising / Promotions</td><td>Miaomiao</td></tr>
+  <tr><td>Part 3 ③ Public Relations</td><td>Teammate</td></tr>
+  <tr><td>Part 3 ④ Employee Engagement</td><td>Teammate</td></tr>
+  <tr><td>Part 3 ⑤ Social Media</td><td>Miaomiao + teammate</td></tr>
+  <tr><td>Part 3 ⑥ Timeline (+ risks)</td><td>Teammate</td></tr>
+  <tr><td>Part 3 ⑦ KPIs + closing</td><td>Teammate</td></tr>
 </table></div>
 <p class="src">Part 3 is worth 50 points; Creativity / Visuals and Presentation are 10 each. Source: assignment PDF pp. 15–17, 20.</p>
 <div class="why"><span class="lbl">How we present</span>
@@ -202,7 +207,8 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </div>
 
 <h2 data-sec="agency" data-nav="1 Agency"><span class="n">1</span>Our agency: Six17</h2>
-<div class="plan"><span class="lbl">Decided</span>
+<div class="dl"><span class="lbl">Full files</span><a href="files/Six17-Agency.md" download>Six17 agency intro</a></div>
+<div class="plan"><span class="lbl">In short</span>
   <p><b>Six17</b> (say "six seventeen") · <b>We start conversations.</b> A marketing communications studio in Boston.</p>
   <p>We are three people who grew up in Kazakhstan, India and China, plus three AIs (Claude, Codex and Midjourney), so the team is six. That is where the 6 in our logo comes from. The team also covers design and technology, so we can show a client a creative idea working early, often as a demo rather than a slide.</p>
 </div>
@@ -226,6 +232,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <p class="src">The website opens like a dating app: Gen Z swipe left on Bud Light ("Sorry, but no."), then Six17 slides in, pulls the card back, and it's a match.</p>
 
 <h2 data-sec="swot" data-nav="2 SWOT + segments"><span class="n">2</span>SWOT and three target segments</h2>
+<div class="dl"><span class="lbl">Full files</span><a href="files/Part2-SWOT-Segments-ZH.md" download>Part 2 full notes (Chinese)</a><a href="files/Brand-Analysis-Miaomiao.docx" download>Brand analysis (Miaomiao)</a></div>
 <div class="plan"><span class="lbl">The story of Part 2</span>
   <p>SWOT (the big picture) → conclusion: <b>win Gen Z back at the party</b> → the brand shift (why, how, who did it before) → three segments, each with a need, a brand goal and a real case.</p>
 </div>
@@ -295,7 +302,8 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </details>
 
 <h2 data-sec="bigidea" data-nav="3① Big Idea"><span class="n">3①</span>Big Idea: Your can. Your crew.</h2>
-<p class="src">Teacher: one product messaging platform used across all marketing channels. Owner: Miaomiao · <span class="st done">Decided</span></p>
+<div class="dl"><span class="lbl">Full files</span><a href="files/Campaign-Outline-ZH.md" download>Campaign outline (Chinese)</a></div>
+<p class="src">Teacher: one product messaging platform used across all marketing channels. Owner: Miaomiao</p>
 <div class="plan"><span class="lbl">The platform</span>
   <p><b>Your can. Your crew.</b> The same Bud Light inside, new cans outside.</p>
   <p><b>Your can</b> = 12 personality cans, one for every kind of person. <b>Your crew</b> = the 12-can Crew Pack with one of each, a whole friend group in one box.</p>
@@ -320,7 +328,8 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <div class="risk"><h3>Coca-Cola Middle East 2015 · "Labels are for cans, not people."</h3><p>A Ramadan can with the logo removed, against putting people in boxes. That's why our words are personalities and hobbies, and the result in the sticker game is a mix (see ②).</p></div>
 
 <h2 data-sec="ads" data-nav="3② Ads / Promotions"><span class="n">3②</span>Advertising / Promotions</h2>
-<p class="src">Teacher: three creative concepts for the campaign launched the week before Black Friday; say which funnel level each targets and the desired outcome. It doesn't have to be a traditional ad: promotions, collaborations and online campaigns all count. Owner: Miaomiao · <span class="st wip">In progress</span></p>
+<div class="dl"><span class="lbl">Full files</span><a href="files/Part3-2-Ads-ZH.md" download>② full notes (Chinese)</a></div>
+<p class="src">Teacher: three creative concepts for the campaign launched the week before Black Friday; say which funnel level each targets and the desired outcome. It doesn't have to be a traditional ad: promotions, collaborations and online campaigns all count. Owner: Miaomiao</p>
 <div class="plan"><span class="lbl">Shape (decided)</span>
   <p>One concept per segment, one per funnel level. Launch week: <b>Nov 19–25, 2027</b> (Thanksgiving Nov 25, Black Friday Nov 26, Cyber Monday Nov 29).</p>
 </div>
@@ -347,13 +356,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </ul>
 
 <h3>The hidden can · THIS ONE'S FOR ME</h3>
-<figure><img src="hidden-can.jpg" alt="Hidden can design options: a mirror can, a patchwork can, and a white can before and after chilling"><figcaption>Left to right: A mirror can · B patchwork can · C cold-reveal can, at room temperature and after chilling (the "me" appears when cold).</figcaption></figure>
-<ul>
-  <li><b>Decided:</b> the hidden can reads <b>THIS ONE'S FOR ME</b>. It keeps the same frame as the 12 cans (the classic royal-blue BUD LIGHT box, a sticker on top that says <b>me</b>, and a small "THIS ONE'S FOR ME." label at the bottom), so it still reads as Bud Light.</li>
-  <li><b>Why "me":</b> every other can is "for" a type of person; the hidden one is for you, the moment you pull it. It's made to be filmed and shared.</li>
-  <li><b>Look, still to choose:</b> A <b>mirror can</b> (the whole can is a mirror, so you see yourself in it) or C <b>cold-reveal can</b> (plain white at room temperature, "me" appears once it's chilled; Coors Light's cold-activated cans are the precedent).</li>
-  <li><b>Blind-box box (idea, still to confirm):</b> all royal blue with the big white BUD LIGHT, a question-mark can silhouette and a "NO PEEKING" tape strip, no colourful cans or stickers printed on it. The regular Crew Pack box stays close to a normal Bud Light box.</li>
-</ul>
+<p>Its design is <b>not decided yet</b>. Miaomiao will add it here once it is ready.</p>
 
 <h3>Concept 3 · Deck Your Can sticker game, online + in person → Self-Expressers · Bottom: loyalty / sharing</h3>
 <ul>
@@ -368,13 +371,13 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <details class="db"><summary>Still being decided</summary>
   <ul>
     <li>Blind box: always 12 different personalities (just unseen) with about 1 hidden can per 12 boxes (1/144 per can, a common Pop Mart hidden-figure rate)? How the box opens.</li>
-    <li>Hidden-can look: A mirror can or C cold-reveal can; the blind-box box design.</li>
+    <li>Hidden-can design: not decided yet.</li>
     <li>The outline's TV spot "No more dad jokes" (dad can tells a bad joke → kid can rolls its eyes → a Gen Z party opens a Crew Pack → dad still gets laughs at his own tailgate) may sit inside Concept 1.</li>
   </ul>
 </details>
 
 <h2 data-sec="pr" data-nav="3③ PR"><span class="n">3③</span>Public Relations</h2>
-<p class="src">Owner: teammate · <span class="st todo">Owner to write</span></p>
+<p class="src">Owner: teammate</p>
 <div class="plan"><span class="lbl">Teacher asks for</span>
   <ul>
     <li>A <b>timeline</b> of PR activities that builds visibility around the launch</li>
@@ -385,7 +388,6 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </div>
 <h3>What you can use</h3>
 <ul>
-  <li><b>Press release format</b> from Miaomiao's Press Release homework: FOR IMMEDIATE RELEASE · Bud Light Media Relations / Anheuser-Busch · dateline ST. LOUIS, Mo. · a quote from AB InBev CEO Michel Doukeris · About Bud Light / About Anheuser-Busch at the end. <b>Careful:</b> that homework was about Bud Light Rally (non-alcoholic, Sept 15). Our campaign is personality cans + Crew Pack and the date is <b>Sept 21</b>.</li>
   <li><b>Story to tell:</b> the 12 cans and the Crew Pack (①), Black Friday offers and the blind box (②), the sticker game and creator collaboration (②).</li>
   <li><b>Media rule:</b> only media and creators whose audience is mostly 21+.</li>
   <li><b>Don't</b> revisit 2023 in the release; keep it about what's new.</li>
@@ -400,7 +402,8 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </details>
 
 <h2 data-sec="employee" data-nav="3④ Employees"><span class="n">3④</span>Employee Engagement</h2>
-<p class="src">Owner: teammate · <span class="st todo">Owner to write</span></p>
+<div class="dl"><span class="lbl">Full files</span><a href="files/Internal-Comms-Miaomiao.pdf" download>Internal Comms homework (PDF)</a><a href="files/Internal-Comms-Miaomiao.docx" download>Internal Comms homework (Word)</a></div>
+<p class="src">Owner: teammate</p>
 <div class="plan"><span class="lbl">Teacher asks for</span>
   <ul>
     <li>How to <b>educate employees before and after</b> the launch</li>
@@ -430,7 +433,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </details>
 
 <h2 data-sec="social" data-nav="3⑤ Social"><span class="n">3⑤</span>Social Media</h2>
-<p class="src">Owner: teammate · <span class="st todo">Owner to write</span></p>
+<p class="src">Owner: Miaomiao + teammate</p>
 <div class="plan"><span class="lbl">Teacher asks for</span>
   <ul>
     <li>The <b>top three social channels</b> and why</li>
@@ -458,7 +461,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </ul>
 
 <h2 data-sec="timeline" data-nav="3⑥ Timeline"><span class="n">3⑥</span>Timeline (with risks)</h2>
-<p class="src">Owner: teammate · <span class="st todo">Owner to write</span></p>
+<p class="src">Owner: teammate</p>
 <div class="plan"><span class="lbl">Teacher asks for</span>
   <p>The product launches in <b>September</b>. One pre- and post-launch timeline with key milestones across all disciplines (ads, PR, employees, social, sales), including <b>Black Friday and Cyber Monday</b> and tactics to drive sales on those days.</p>
 </div>
@@ -475,7 +478,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <div class="risk"><h3>Buzz fades</h3><p>Guinness slowed after its peak. Fix: weekly Crew League content keeps it going all season.</p></div>
 
 <h2 data-sec="kpi" data-nav="3⑦ KPIs"><span class="n">3⑦</span>Measurement (KPIs) + closing</h2>
-<p class="src">Owner: teammate · <span class="st todo">Owner to write</span></p>
+<p class="src">Owner: teammate</p>
 <div class="plan"><span class="lbl">Teacher asks for</span>
   <p>Suggested <b>KPIs for determining success across each channel</b>: ② advertising / promotions, ③ PR, ④ employees, ⑤ social.</p>
 </div>
@@ -501,24 +504,24 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <header class="band"><div class="wrap">
   <div class="eyebrow">CM 730 · Bud Light 2027 营销活动 · 小组简报 · 更新于 Nov 29</div>
   <h1>Your can. <span class="frame">Your crew.</span></h1>
-  <p class="lede">这份简报现在按照 <b>作业 PDF 的顺序，逐部分展开</b>：第 1 部分是代理公司 → 第 2 部分是 SWOT 和目标细分人群 → 第 3 部分是营销计划的七项内容。每个部分都写清楚 <b>谁负责</b>， <b>哪些已经定好</b>、背后的 <b>真实案例和数据</b> ，以及 <b>还有什么要做</b>。标着 <b>初步想法</b> 的框只是建议，最终由这部分的负责人决定。</p>
-  <div class="tags status-key"><span class="st done">已定</span><span class="st wip">进行中</span><span class="st todo">待负责人写</span></div>
+  <p class="lede">这份简报照着 <b>老师作业 PDF 的顺序逐部分展开</b>：第 1 部分代理公司 → 第 2 部分 SWOT 和目标人群 → 第 3 部分七项计划。每一部分写了 <b>谁负责</b>、目前有什么、背后的 <b>真实案例和数字</b>、还要做什么。这一页是简易版，<b>完整资料</b> 在每部分下面可以点击下载。标着 <b>草稿想法</b> 的框只是建议，由这一部分的负责人决定。</p>
 </div></header>
 
 <main class="wrap">
 
 <h2 data-sec="overview" data-nav="总览"><span class="n">·</span>目前进展</h2>
+<div class="dl"><span class="lbl">完整资料下载</span><a href="files/Assignment-Final-Team.pdf" download>作业要求 PDF</a><a href="files/Campaign-Outline-ZH.md" download>Campaign 大纲（中文）</a><a href="files/Evidence-Library-ZH.md" download>讨论与证据库（中文）</a></div>
 <div class="tbl"><table>
-  <tr><th>部分（分数）</th><th>负责人</th><th>状态</th></tr>
-  <tr><td>第 1 部分 · 代理公司（10）</td><td>Miaomiao</td><td><span class="st done">已定</span></td></tr>
-  <tr><td>第 2 部分 · SWOT + 3 类人群（20）</td><td>Miaomiao</td><td><span class="st done">已定</span></td></tr>
-  <tr><td>第 3 部分 ① 核心创意</td><td>Miaomiao</td><td><span class="st done">已定</span></td></tr>
-  <tr><td>第 3 部分 ② 广告 / 促销</td><td>Miaomiao</td><td><span class="st wip">进行中</span></td></tr>
-  <tr><td>第 3 部分 ③ 公共关系</td><td>组员</td><td><span class="st todo">待负责人写</span></td></tr>
-  <tr><td>第 3 部分 ④ 员工参与</td><td>组员</td><td><span class="st todo">待负责人写</span></td></tr>
-  <tr><td>第 3 部分 ⑤ 社交媒体</td><td>组员</td><td><span class="st todo">待负责人写</span></td></tr>
-  <tr><td>第 3 部分 ⑥ 时间安排（+ 风险）</td><td>组员</td><td><span class="st todo">待负责人写</span></td></tr>
-  <tr><td>第 3 部分 ⑦ 关键绩效指标 + 结尾</td><td>组员</td><td><span class="st todo">待负责人写</span></td></tr>
+  <tr><th>部分（分数）</th><th>负责人</th></tr>
+  <tr><td>第 1 部分 · 代理公司（10）</td><td>Miaomiao</td></tr>
+  <tr><td>第 2 部分 · SWOT + 3 类人群（20）</td><td>Miaomiao</td></tr>
+  <tr><td>第 3 部分 ① 核心创意</td><td>Miaomiao</td></tr>
+  <tr><td>第 3 部分 ② 广告 / 促销</td><td>Miaomiao</td></tr>
+  <tr><td>第 3 部分 ③ 公共关系</td><td>组员</td></tr>
+  <tr><td>第 3 部分 ④ 员工参与</td><td>组员</td></tr>
+  <tr><td>第 3 部分 ⑤ 社交媒体</td><td>Miaomiao + 组员</td></tr>
+  <tr><td>第 3 部分 ⑥ 时间安排（+ 风险）</td><td>组员</td></tr>
+  <tr><td>第 3 部分 ⑦ 关键绩效指标 + 结尾</td><td>组员</td></tr>
 </table></div>
 <p class="src">第 3 部分占 50 分；创意 / 视觉和展示各占 10 分。来源：作业 PDF 第 15–17、20 页。</p>
 <div class="why"><span class="lbl">我们怎么展示</span>
@@ -527,7 +530,8 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </div>
 
 <h2 data-sec="agency" data-nav="1 代理公司"><span class="n">1</span>我们的代理公司：Six17</h2>
-<div class="plan"><span class="lbl">已定</span>
+<div class="dl"><span class="lbl">完整资料下载</span><a href="files/Six17-Agency.md" download>Six17 公司介绍</a></div>
+<div class="plan"><span class="lbl">简介</span>
   <p><b>Six17</b> （读作 "six seventeen"）· <b>我们让对话开始。</b> 一家位于波士顿的营销传播工作室。</p>
   <p>我们是三个分别在哈萨克斯坦、印度和中国长大的人，加上三个 AI（Claude、Codex 和 Midjourney），团队一共六位。这就是标志里数字 6 的来历。团队也有设计和技术能力，所以我们能在早期就把创意做出来给客户看，经常直接展示能用的演示，而不只是一张幻灯片。</p>
 </div>
@@ -551,6 +555,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <p class="src">网站开头像交友软件：Z 世代对 Bud Light 左滑（"Sorry, but no."），接着 Six17 滑进来，把卡片拉回去，配对成功。</p>
 
 <h2 data-sec="swot" data-nav="2 SWOT + 细分人群"><span class="n">2</span>SWOT 和三类目标人群</h2>
+<div class="dl"><span class="lbl">完整资料下载</span><a href="files/Part2-SWOT-Segments-ZH.md" download>Part 2 完整整理（中文）</a><a href="files/Brand-Analysis-Miaomiao.docx" download>品牌分析（Miaomiao）</a></div>
 <div class="plan"><span class="lbl">第 2 部分的思路</span>
   <p>SWOT（整体情况）→ 结论： <b>在派对上赢回 Z 世代</b> → 品牌转变（为什么转、怎么转、以前谁做过）→ 三类人群，每类都有需求、品牌目标和真实案例。</p>
 </div>
@@ -620,7 +625,8 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </details>
 
 <h2 data-sec="bigidea" data-nav="3① 核心创意"><span class="n">3①</span>核心创意：Your can. Your crew.</h2>
-<p class="src">老师要求：所有营销渠道都使用同一个产品传播主张。负责人：Miaomiao · <span class="st done">已定</span></p>
+<div class="dl"><span class="lbl">完整资料下载</span><a href="files/Campaign-Outline-ZH.md" download>Campaign 大纲（中文）</a></div>
+<p class="src">老师要求：所有营销渠道都使用同一个产品传播主张。负责人：Miaomiao</p>
 <div class="plan"><span class="lbl">传播主张</span>
   <p><b>Your can. Your crew.</b> 里面还是同样的 Bud Light，外面换上新罐子。</p>
   <p><b>你的罐子</b> = 12 款性格罐，每一种人都能找到适合自己的。 <b>你的伙伴</b> = 12 罐装 Crew Pack，每款各一罐，一箱装下整个朋友团。</p>
@@ -645,7 +651,8 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <div class="risk"><h3>Coca-Cola 中东 2015 · "Labels are for cans, not people."</h3><p>一款去掉标志的 Ramadan 罐，表达反对给人贴标签。所以我们的词只讲性格和爱好，贴纸游戏的结果也会是多种特质的组合（见 ②）。</p></div>
 
 <h2 data-sec="ads" data-nav="3② 广告 / 促销"><span class="n">3②</span>广告 / 促销</h2>
-<p class="src">老师要求：为黑色星期五前一周启动的营销活动提出三个创意概念；说明每个概念针对营销漏斗哪一层，以及希望达到什么结果。不一定要做传统广告：促销、合作和线上活动都算。负责人：Miaomiao · <span class="st wip">进行中</span></p>
+<div class="dl"><span class="lbl">完整资料下载</span><a href="files/Part3-2-Ads-ZH.md" download>② 完整内容稿（中文）</a></div>
+<p class="src">老师要求：为黑色星期五前一周启动的营销活动提出三个创意概念；说明每个概念针对营销漏斗哪一层，以及希望达到什么结果。不一定要做传统广告：促销、合作和线上活动都算。负责人：Miaomiao</p>
 <div class="plan"><span class="lbl">框架（已定）</span>
   <p>每类人群一个概念，每层漏斗一个概念。启动周： <b>Nov 19–25, 2027</b> （感恩节 Nov 25，黑色星期五 Nov 26，网络星期一 Nov 29）。</p>
 </div>
@@ -672,13 +679,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </ul>
 
 <h3>隐藏罐 · THIS ONE'S FOR ME</h3>
-<figure><img src="hidden-can.jpg" alt="隐藏罐的几个外观方向：镜面罐、拼布罐、遇冷显字罐常温和冰过以后"><figcaption>从左到右：A 镜面罐 · B 拼布罐 · C 遇冷显字罐（常温 / 冰过以后，冰过才显出 "me"）。</figcaption></figure>
-<ul>
-  <li><b>已定：</b> 隐藏罐写 <b>THIS ONE'S FOR ME</b>。保留 12 罐同一套骨架：经典皇家蓝 BUD LIGHT 方框、顶上一枚写着 <b>me</b> 的贴纸、底下 "THIS ONE'S FOR ME." 小标签，一看还是 Bud Light。</li>
-  <li><b>为什么是 "me"：</b> 别的罐子都是送给某一种人的，隐藏罐是给抽到它的你自己的，天生适合拍下来晒。</li>
-  <li><b>外观还在挑：</b> A <b>镜面罐</b>（整罐是镜子，照见的就是你），或 C <b>遇冷显字罐</b>（常温是白罐，冰过才显出 "me"；先例是 Coors Light 的遇冷变色罐）。</li>
-  <li><b>盲盒纸盒（想法，待确认）：</b> 整盒皇家蓝 + 白色大字 BUD LIGHT，加一个问号罐剪影和一条 "NO PEEKING" 胶带，不印彩色的罐子和贴纸。普通 Crew Pack 的盒子跟平常的 Bud Light 差不多。</li>
-</ul>
+<p>外观设计 <b>还没定</b>，定了以后 Miaomiao 再放上来。</p>
 
 <h3>概念 3 · Deck Your Can 贴纸游戏，线上 + 线下 → Self-Expressers · 下层：忠诚 / 分享</h3>
 <ul>
@@ -693,13 +694,13 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <details class="db"><summary>还没定的事</summary>
   <ul>
     <li>盲盒：始终有 12 种不同性格（只是看不见），大约每 12 箱有 1 罐隐藏款（每罐概率 1/144，是 Pop Mart 常见的隐藏款概率）？箱子怎么打开。</li>
-    <li>隐藏罐外观：A 镜面罐还是 C 遇冷显字罐；盲盒纸盒的设计。</li>
+    <li>隐藏罐设计：还没定。</li>
     <li>大纲里的电视广告 "No more dad jokes"（爸爸罐讲冷笑话 → 孩子罐翻白眼 → Z 世代派对打开 Crew Pack → 爸爸在自己的赛前聚会里依旧能逗大家笑）可以放进概念 1。</li>
   </ul>
 </details>
 
 <h2 data-sec="pr" data-nav="3③ 公共关系"><span class="n">3③</span>公共关系</h2>
-<p class="src">负责人：组员 · <span class="st todo">待负责人写</span></p>
+<p class="src">负责人：组员</p>
 <div class="plan"><span class="lbl">老师要求</span>
   <ul>
     <li>一份 <b>时间表</b> ，安排上市前后的公关活动，提高曝光度</li>
@@ -710,7 +711,6 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </div>
 <h3>可以用的内容</h3>
 <ul>
-  <li><b>新闻稿格式</b> 参考 Miaomiao 的新闻稿作业：FOR IMMEDIATE RELEASE · Bud Light Media Relations / Anheuser-Busch · dateline ST. LOUIS, Mo. · 引用 AB InBev 首席执行官 Michel Doukeris 的话 · 结尾用 About Bud Light / About Anheuser-Busch。 <b>注意：</b> 那份作业讲的是 Bud Light Rally（无酒精，Sept 15）。我们的活动是性格罐 + Crew Pack，日期是 <b>Sept 21</b>.</li>
   <li><b>要讲的故事：</b> 12 款罐子和 Crew Pack（①）、黑色星期五优惠和盲盒（②）、贴纸游戏和创作者合作（②）。</li>
   <li><b>媒体规则：</b> 只选受众以 21+ 为主的媒体和创作者。</li>
   <li><b>不要</b> 在新闻稿里重提 2023；重点放在新内容上。</li>
@@ -725,7 +725,8 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </details>
 
 <h2 data-sec="employee" data-nav="3④ 员工"><span class="n">3④</span>员工参与</h2>
-<p class="src">负责人：组员 · <span class="st todo">待负责人写</span></p>
+<div class="dl"><span class="lbl">完整资料下载</span><a href="files/Internal-Comms-Miaomiao.pdf" download>Internal Comms 作业（PDF）</a><a href="files/Internal-Comms-Miaomiao.docx" download>Internal Comms 作业（Word）</a></div>
+<p class="src">负责人：组员</p>
 <div class="plan"><span class="lbl">老师要求</span>
   <ul>
     <li>如何在 <b>上市前后向员工介绍情况</b> ，让他们了解这次上市</li>
@@ -755,7 +756,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </details>
 
 <h2 data-sec="social" data-nav="3⑤ 社交媒体"><span class="n">3⑤</span>社交媒体</h2>
-<p class="src">负责人：组员 · <span class="st todo">待负责人写</span></p>
+<p class="src">负责人：Miaomiao + 组员</p>
 <div class="plan"><span class="lbl">老师要求</span>
   <ul>
     <li>写出 <b>最重要的三个社交渠道</b> 及选择理由</li>
@@ -783,7 +784,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </ul>
 
 <h2 data-sec="timeline" data-nav="3⑥ 时间安排"><span class="n">3⑥</span>时间安排（含风险）</h2>
-<p class="src">负责人：组员 · <span class="st todo">待负责人写</span></p>
+<p class="src">负责人：组员</p>
 <div class="plan"><span class="lbl">老师要求</span>
   <p>产品在 <b>九月</b>上市。需要一份覆盖上市前后的时间表，把各领域（广告、公关、员工、社交媒体、销售）的关键节点放在一起，包括 <b>黑色星期五和网络星期一</b> ，以及在这些日子带动销售的做法。</p>
 </div>
@@ -800,7 +801,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <div class="risk"><h3>热度消退</h3><p>Guinness 在高峰后增速放缓。解决办法：每周用 Crew League 内容维持整个季节的热度。</p></div>
 
 <h2 data-sec="kpi" data-nav="3⑦ 关键绩效指标"><span class="n">3⑦</span>效果衡量（关键绩效指标）+ 结尾</h2>
-<p class="src">负责人：组员 · <span class="st todo">待负责人写</span></p>
+<p class="src">负责人：组员</p>
 <div class="plan"><span class="lbl">老师要求</span>
   <p>建议用于 <b>判断各渠道是否成功的关键绩效指标</b>：② 广告 / 促销、③ 公关、④ 员工、⑤ 社交媒体。</p>
 </div>
@@ -825,24 +826,24 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <header class="band"><div class="wrap">
   <div class="eyebrow">CM 730 · кампания Bud Light 2027 · бриф команды · обновлено Nov 29</div>
   <h1>Your can. <span class="frame">Your crew.</span></h1>
-  <p class="lede">Теперь этот бриф следует <b>структуре задания в PDF, часть за частью</b>: часть 1 — агентство → часть 2 — SWOT и целевые сегменты → часть 3 — семь пунктов плана. В каждой части указано, <b>кто за неё отвечает</b>, <b>что уже решено</b>, какие <b>реальные примеры и цифры</b> стоят за решениями и <b>что ещё предстоит сделать</b>. Блоки с пометкой <b>Черновые идеи</b> содержат только предложения; решение принимает ответственный за эту часть.</p>
-  <div class="tags status-key"><span class="st done">Решено</span><span class="st wip">В работе</span><span class="st todo">Предстоит написать ответственному</span></div>
+  <p class="lede">Этот бриф идёт <b>по заданию в PDF, часть за частью</b>: часть 1 — агентство → часть 2 — SWOT и целевые сегменты → часть 3 — семь пунктов плана. В каждой части указано, <b>кто отвечает</b>, что уже есть, <b>реальные примеры и цифры</b> и что ещё нужно сделать. Эта страница — короткая версия; <b>полные файлы</b> можно скачать под каждой частью. Блоки с пометкой <b>«Черновые идеи»</b> — только предложения, решает ответственный за часть.</p>
 </div></header>
 
 <main class="wrap">
 
 <h2 data-sec="overview" data-nav="Обзор"><span class="n">·</span>Где мы сейчас</h2>
+<div class="dl"><span class="lbl">Полные файлы</span><a href="files/Assignment-Final-Team.pdf" download>Задание (PDF)</a><a href="files/Campaign-Outline-ZH.md" download>План кампании (на китайском)</a><a href="files/Evidence-Library-ZH.md" download>Обсуждения и источники (на китайском)</a></div>
 <div class="tbl"><table>
-  <tr><th>Часть (баллы)</th><th>Ответственный</th><th>Статус</th></tr>
-  <tr><td>Часть 1 · Агентство (10)</td><td>Miaomiao</td><td><span class="st done">Решено</span></td></tr>
-  <tr><td>Часть 2 · SWOT + 3 сегмента (20)</td><td>Miaomiao</td><td><span class="st done">Решено</span></td></tr>
-  <tr><td>Часть 3 ① Главная идея</td><td>Miaomiao</td><td><span class="st done">Решено</span></td></tr>
-  <tr><td>Часть 3 ② Реклама / продвижение</td><td>Miaomiao</td><td><span class="st wip">В работе</span></td></tr>
-  <tr><td>Часть 3 ③ Связи с общественностью</td><td>Участник команды</td><td><span class="st todo">Предстоит написать ответственному</span></td></tr>
-  <tr><td>Часть 3 ④ Вовлечение сотрудников</td><td>Участник команды</td><td><span class="st todo">Предстоит написать ответственному</span></td></tr>
-  <tr><td>Часть 3 ⑤ Социальные сети</td><td>Участник команды</td><td><span class="st todo">Предстоит написать ответственному</span></td></tr>
-  <tr><td>Часть 3 ⑥ График (+ риски)</td><td>Участник команды</td><td><span class="st todo">Предстоит написать ответственному</span></td></tr>
-  <tr><td>Часть 3 ⑦ Ключевые показатели эффективности + завершение</td><td>Участник команды</td><td><span class="st todo">Предстоит написать ответственному</span></td></tr>
+  <tr><th>Часть (баллы)</th><th>Ответственный</th></tr>
+  <tr><td>Часть 1 · Агентство (10)</td><td>Miaomiao</td></tr>
+  <tr><td>Часть 2 · SWOT + 3 сегмента (20)</td><td>Miaomiao</td></tr>
+  <tr><td>Часть 3 ① Главная идея</td><td>Miaomiao</td></tr>
+  <tr><td>Часть 3 ② Реклама / продвижение</td><td>Miaomiao</td></tr>
+  <tr><td>Часть 3 ③ Связи с общественностью</td><td>Участник команды</td></tr>
+  <tr><td>Часть 3 ④ Вовлечение сотрудников</td><td>Участник команды</td></tr>
+  <tr><td>Часть 3 ⑤ Социальные сети</td><td>Miaomiao + участник команды</td></tr>
+  <tr><td>Часть 3 ⑥ График (+ риски)</td><td>Участник команды</td></tr>
+  <tr><td>Часть 3 ⑦ Ключевые показатели эффективности + завершение</td><td>Участник команды</td></tr>
 </table></div>
 <p class="src">Часть 3 оценивается в 50 баллов; креатив / визуальная часть и презентация — по 10 баллов. Источник: PDF с заданием, стр. 15–17, 20.</p>
 <div class="why"><span class="lbl">Как мы представляем работу</span>
@@ -851,7 +852,8 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </div>
 
 <h2 data-sec="agency" data-nav="1 Агентство"><span class="n">1</span>Наше агентство: Six17</h2>
-<div class="plan"><span class="lbl">Решено</span>
+<div class="dl"><span class="lbl">Полные файлы</span><a href="files/Six17-Agency.md" download>О агентстве Six17</a></div>
+<div class="plan"><span class="lbl">Коротко</span>
   <p><b>Six17</b>  (произносится "six seventeen") · <b>Мы начинаем разговоры.</b> Студия маркетинговых коммуникаций в Бостоне.</p>
   <p>Нас трое, мы выросли в Казахстане, Индии и Китае. Ещё с нами три ИИ: Claude, Codex и Midjourney. Итого в команде шесть участников — отсюда 6 в нашем логотипе. Мы также занимаемся дизайном и технологиями, поэтому можем уже на раннем этапе показать клиенту идею в действии: часто это работающий прототип, а не слайд.</p>
 </div>
@@ -875,6 +877,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <p class="src">Сайт начинается как приложение для знакомств: поколение Z смахивает Bud Light влево ("Sorry, but no."), затем появляется Six17, возвращает карточку — и получается совпадение.</p>
 
 <h2 data-sec="swot" data-nav="2 SWOT + сегменты"><span class="n">2</span>SWOT и три целевых сегмента</h2>
+<div class="dl"><span class="lbl">Полные файлы</span><a href="files/Part2-SWOT-Segments-ZH.md" download>Часть 2 полностью (на китайском)</a><a href="files/Brand-Analysis-Miaomiao.docx" download>Анализ бренда (Miaomiao)</a></div>
 <div class="plan"><span class="lbl">Логика части 2</span>
   <p>SWOT (общая картина) → вывод: <b>вернуть поколение Z на вечеринках</b> → изменение бренда (почему, как, кто уже так делал) → три сегмента, у каждого своя потребность, цель для бренда и реальный пример.</p>
 </div>
@@ -944,7 +947,8 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </details>
 
 <h2 data-sec="bigidea" data-nav="3① Главная идея"><span class="n">3①</span>Главная идея: Your can. Your crew.</h2>
-<p class="src">Задание преподавателя: единая платформа сообщений о продукте для всех маркетинговых каналов. Ответственная: Miaomiao · <span class="st done">Решено</span></p>
+<div class="dl"><span class="lbl">Полные файлы</span><a href="files/Campaign-Outline-ZH.md" download>План кампании (на китайском)</a></div>
+<p class="src">Задание преподавателя: единая платформа сообщений о продукте для всех маркетинговых каналов. Ответственная: Miaomiao</p>
 <div class="plan"><span class="lbl">Платформа сообщений</span>
   <p><b>Your can. Your crew.</b> Внутри тот же Bud Light, снаружи новые банки.</p>
   <p><b>Твоя банка</b> = 12 банок с характерами, для самых разных людей. <b>Твоя компания</b> = Crew Pack из 12 банок, по одной каждого вида: вся компания друзей в одной коробке.</p>
@@ -969,7 +973,8 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <div class="risk"><h3>Coca-Cola на Ближнем Востоке 2015 · "Labels are for cans, not people."</h3><p>Банка к Ramadan без логотипа, против навешивания ярлыков на людей. Поэтому наши слова — о характере и увлечениях, а результат игры со стикерами представляет собой сочетание качеств (см. ②).</p></div>
 
 <h2 data-sec="ads" data-nav="3② Реклама / продвижение"><span class="n">3②</span>Реклама / продвижение</h2>
-<p class="src">Задание преподавателя: три креативные концепции для кампании, которая стартует за неделю до Чёрной пятницы; указать уровень воронки и желаемый результат каждой. Это не обязательно традиционная реклама: подходят акции, сотрудничество и онлайн-кампании. Ответственная: Miaomiao · <span class="st wip">В работе</span></p>
+<div class="dl"><span class="lbl">Полные файлы</span><a href="files/Part3-2-Ads-ZH.md" download>② полностью (на китайском)</a></div>
+<p class="src">Задание преподавателя: три креативные концепции для кампании, которая стартует за неделю до Чёрной пятницы; указать уровень воронки и желаемый результат каждой. Это не обязательно традиционная реклама: подходят акции, сотрудничество и онлайн-кампании. Ответственная: Miaomiao</p>
 <div class="plan"><span class="lbl">Структура (решено)</span>
   <p>Одна концепция для каждого сегмента и каждого уровня воронки. Неделя запуска: <b>Nov 19–25, 2027</b> (День благодарения Nov 25, Чёрная пятница Nov 26, Киберпонедельник Nov 29).</p>
 </div>
@@ -996,13 +1001,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </ul>
 
 <h3>Скрытая банка · THIS ONE'S FOR ME</h3>
-<figure><img src="hidden-can.jpg" alt="Варианты скрытой банки: зеркальная, лоскутная и белая банка до и после охлаждения"><figcaption>Слева направо: A зеркальная банка · B лоскутная банка · C банка, проявляющаяся на холоде (при комнатной температуре и после охлаждения — "me" появляется, когда банка холодная).</figcaption></figure>
-<ul>
-  <li><b>Решено:</b> на скрытой банке написано <b>THIS ONE'S FOR ME</b>. Она сохраняет ту же основу, что и 12 банок: классическая королевская синяя плашка BUD LIGHT, наклейка сверху со словом <b>me</b> и маленькая надпись "THIS ONE'S FOR ME." внизу — сразу видно, что это Bud Light.</li>
-  <li><b>Почему "me":</b> все остальные банки — «для» какого-то типа людей, а скрытая — для тебя самого, в момент, когда ты её вытянул. Её хочется снять и выложить.</li>
-  <li><b>Внешний вид ещё выбираем:</b> A <b>зеркальная банка</b> (вся банка — зеркало, в ней видишь себя) или C <b>банка, проявляющаяся на холоде</b> (белая при комнатной температуре, "me" появляется после охлаждения; прецедент — банки Coors Light, меняющие цвет на холоде).</li>
-  <li><b>Коробка «вслепую» (идея, ещё не подтверждена):</b> вся королевская синяя с большой белой надписью BUD LIGHT, силуэт банки со знаком вопроса и лента "NO PEEKING", без разноцветных банок и наклеек. Коробка обычного Crew Pack почти как у обычного Bud Light.</li>
-</ul>
+<p>Дизайн <b>ещё не решён</b>. Miaomiao добавит его сюда, когда он будет готов.</p>
 
 <h3>Концепция 3 · Игра со стикерами Deck Your Can, онлайн + очно → Self-Expressers · Низ: лояльность / обмен</h3>
 <ul>
@@ -1017,13 +1016,13 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <details class="db"><summary>Что ещё обсуждается</summary>
   <ul>
     <li>Слепая коробка: всегда 12 разных характеров (просто их не видно), примерно 1 секретная банка на 12 коробок (1/144 на банку — распространённая частота секретных фигурок Pop Mart)? Как открывается коробка.</li>
-    <li>Внешний вид скрытой банки: A зеркальная или C проявляющаяся на холоде; дизайн коробки «вслепую».</li>
+    <li>Дизайн скрытой банки: ещё не решён.</li>
     <li>Телевизионный ролик из плана "No more dad jokes" (банка-папа рассказывает неудачную шутку → банка-ребёнок закатывает глаза → на вечеринке поколения Z открывают Crew Pack → папа по-прежнему смешит свою компанию на встрече у стадиона) может войти в концепцию 1.</li>
   </ul>
 </details>
 
 <h2 data-sec="pr" data-nav="3③ Связи с общественностью"><span class="n">3③</span>Связи с общественностью</h2>
-<p class="src">Ответственный: участник команды · <span class="st todo">Предстоит написать ответственному</span></p>
+<p class="src">Ответственный: участник команды</p>
 <div class="plan"><span class="lbl">Что требует преподаватель</span>
   <ul>
     <li>Подготовить <b>график</b> PR-активностей, которые привлекут внимание к запуску</li>
@@ -1034,7 +1033,6 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </div>
 <h3>Что можно использовать</h3>
 <ul>
-  <li><b>Формат пресс-релиза</b> из работы Miaomiao по пресс-релизу: FOR IMMEDIATE RELEASE · Bud Light Media Relations / Anheuser-Busch · dateline ST. LOUIS, Mo. · цитата генерального директора AB InBev Michel Doukeris · в конце About Bud Light / About Anheuser-Busch. <b>Внимание:</b> та работа была о Bud Light Rally (безалкогольный, Sept 15). Наша кампания — банки с характерами + Crew Pack, дата — <b>Sept 21</b>.</li>
   <li><b>О чём рассказывать:</b> 12 банок и Crew Pack (①), предложения к Чёрной пятнице и слепая коробка (②), игра со стикерами и сотрудничество с авторами (②).</li>
   <li><b>Правило для СМИ:</b> только СМИ и авторы с аудиторией преимущественно 21+.</li>
   <li><b>Не нужно</b> возвращаться к 2023 в пресс-релизе; говорим о новом.</li>
@@ -1049,7 +1047,8 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </details>
 
 <h2 data-sec="employee" data-nav="3④ Сотрудники"><span class="n">3④</span>Вовлечение сотрудников</h2>
-<p class="src">Ответственный: участник команды · <span class="st todo">Предстоит написать ответственному</span></p>
+<div class="dl"><span class="lbl">Полные файлы</span><a href="files/Internal-Comms-Miaomiao.pdf" download>Работа по внутренним коммуникациям (PDF)</a><a href="files/Internal-Comms-Miaomiao.docx" download>Работа по внутренним коммуникациям (Word)</a></div>
+<p class="src">Ответственный: участник команды</p>
 <div class="plan"><span class="lbl">Что требует преподаватель</span>
   <ul>
     <li>Как <b>информировать сотрудников до и после</b> запуска</li>
@@ -1079,7 +1078,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </details>
 
 <h2 data-sec="social" data-nav="3⑤ Соцсети"><span class="n">3⑤</span>Социальные сети</h2>
-<p class="src">Ответственный: участник команды · <span class="st todo">Предстоит написать ответственному</span></p>
+<p class="src">Ответственные: Miaomiao + участник команды</p>
 <div class="plan"><span class="lbl">Что требует преподаватель</span>
   <ul>
     <li>Подготовить <b>три основных социальных канала</b> и почему они выбраны</li>
@@ -1107,7 +1106,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 </ul>
 
 <h2 data-sec="timeline" data-nav="3⑥ График"><span class="n">3⑥</span>График (с рисками)</h2>
-<p class="src">Ответственный: участник команды · <span class="st todo">Предстоит написать ответственному</span></p>
+<p class="src">Ответственный: участник команды</p>
 <div class="plan"><span class="lbl">Что требует преподаватель</span>
   <p>Продукт выходит в <b>сентябре</b>. Нужен единый график до и после запуска с ключевыми этапами всех направлений — рекламы, PR, сотрудников, соцсетей, продаж, — включая <b>Чёрную пятницу и Киберпонедельник</b> и приёмы, которые увеличат продажи в эти дни.</p>
 </div>
@@ -1124,7 +1123,7 @@ details.drop .risk:last-child { margin-bottom: 14px; }
 <div class="risk"><h3>Интерес угасает</h3><p>Рост Guinness замедлился после пика. Решение: еженедельный контент Crew League поддерживает интерес весь сезон.</p></div>
 
 <h2 data-sec="kpi" data-nav="3⑦ Ключевые показатели эффективности"><span class="n">3⑦</span>Оценка результатов (ключевые показатели эффективности) + завершение</h2>
-<p class="src">Ответственный: участник команды · <span class="st todo">Предстоит написать ответственному</span></p>
+<p class="src">Ответственный: участник команды</p>
 <div class="plan"><span class="lbl">Что требует преподаватель</span>
   <p>Предложить <b>ключевые показатели эффективности для оценки успеха каждого канала</b>: ② реклама / продвижение, ③ PR, ④ сотрудники, ⑤ соцсети.</p>
 </div>
